@@ -59,38 +59,46 @@
   .layout {
       display: grid;
       grid-template-columns: 320px 1fr;
-      min-height: 100vh;
-  }
-
-  .sidebar {
-      background: var(--brown-dark);
-      color: var(--beige);
-      padding: 3rem 2rem;
-      display: flex;
-      flex-direction: column;
-      gap: 2rem;
-      position: sticky;
-      top: 0;
-      height: 100vh;
-      overflow-y: auto;
-  }
-
-  .avatar-wrap {
-      display: flex;
-      justify-content: center;
-      margin-bottom: 0.5rem;
-  }
-
-.avatar {
-    width: 130px;
-    height: 130px;
-    border-radius: 50%;
-    border: 3px solid var(--accent);
-    object-fit: cover;
-    animation: avatarPulse 4s ease-in-out infinite;
-}
-
-  @keyframes avatarPulse {
+        min-height: 100vh;
+    }
+    
+    .sidebar {
+        background: rgba(92, 74, 50, 0.95);
+        backdrop-filter: blur(12px);
+        color: var(--beige);
+        padding: 3rem 2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        overflow-y: auto;
+        border-right: 1px solid rgba(255, 255, 255, .1);
+    }
+    
+    .avatar-wrap {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 0.5rem;
+    }
+    
+    .avatar {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid var(--accent);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+        transition: transform .4s ease;
+    }
+    
+    .avatar:hover {
+        transform: scale(1.05);
+    }
+    
+    
+    @keyframes avatarPulse {
 
       0%,
       100% {
@@ -577,16 +585,18 @@
   /* REFLECTION SECTION */
   .reflection-grid {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 1rem;
-  }
-
-  .q-card {
-      background: var(--white);
-      border: 1px solid var(--beige-dark);
-      border-radius: 12px;
-      overflow: hidden;
-      transition: box-shadow 0.3s;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .q-card {
+        background: rgba(255, 255, 255, .8);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, .05);
+        border: 1px solid var(--beige-dark);
+        border-radius: 12px;
+        overflow: hidden;
+        transition: box-shadow 0.3s;
   }
 
   .q-card:hover {
